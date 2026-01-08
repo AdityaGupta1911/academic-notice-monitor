@@ -1,0 +1,13 @@
+# Security: Never track the real env file
+.env
+
+# Python compilation files
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+
+# Local memory file (users should generate their own)
+last_state.txt
